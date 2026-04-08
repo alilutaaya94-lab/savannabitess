@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Savannah Bites - Gallery</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ========== NAVIGATION BAR ========== -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="fas fa-utensils me-2"></i>Savannah Bites
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i> Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html"><i class="fas fa-info-circle me-1"></i> About</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html"><i class="fas fa-book-open me-1"></i> Menu</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gallery.html"><i class="fas fa-images me-1"></i> Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html"><i class="fas fa-envelope me-1"></i> Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HEADER ========== -->
+  <section class="page-header">
+    <div class="container">
+      <h1><i class="fas fa-images me-3"></i>Our Gallery</h1>
+      <p>A visual journey through our flavors, ambiance, and happy moments</p>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY SECTION ========== -->
+  <section class="gallery-section">
+    <div class="container">
+      
+      <!-- Large Gallery Items -->
+      <div class="row g-4 mb-4">
+        <div class="col-lg-6">
+          <div class="gallery-item" onclick="openLightbox(0)">
+            <img src="image/interior.png" alt="Restaurant Interior">
+            <div class="gallery-overlay">
+              <i class="fas fa-expand"></i>
+              <h4>Elegant Interior</h4>
+              <p>Our beautifully designed dining space</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="gallery-item" onclick="openLightbox(1)">
+            <img src="image/food.png" alt="Signature Dishes">
+            <div class="gallery-overlay">
+              <i class="fas fa-expand"></i>
+              <h4>Signature Dishes</h4>
+              <p>Authentic African & continental cuisine</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Small Gallery Items -->
+      <div class="row g-3">
+        <div class="col-6 col-md-4">
+          <div class="gallery-item" onclick="openLightbox(2)">
+            <img src="image/customers.png" alt="Happy Customers">
+            <div class="gallery-overlay">
+              <i class="fas fa-expand"></i>
+              <h4>Happy Moments</h4>
+              <p>Creating memories with our guests</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="gallery-item" onclick="openLightbox(3)">
+            <img src="image/1.png" alt="Chef Specials">
+            <div class="gallery-overlay">
+              <i class="fas fa-expand"></i>
+              <h4>Chef Specials</h4>
+              <p>Exquisite culinary creations</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="gallery-item" onclick="openLightbox(4)">
+            <img src="image/interior.png" alt="Private Dining">
+            <div class="gallery-overlay">
+              <i class="fas fa-expand"></i>
+              <h4>Private Dining</h4>
+              <p>Perfect for special occasions</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== STATS SECTION ========== -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <div class="stat-icon">
+              <i class="fas fa-camera"></i>
+            </div>
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Photos Captured</span>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <div class="stat-icon">
+              <i class="fas fa-smile"></i>
+            </div>
+            <span class="stat-number">50K+</span>
+            <span class="stat-label">Happy Guests</span>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <div class="stat-icon">
+              <i class="fas fa-utensils"></i>
+            </div>
+            <span class="stat-number">150+</span>
+            <span class="stat-label">Menu Items</span>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <div class="stat-icon">
+              <i class="fas fa-award"></i>
+            </div>
+            <span class="stat-number">10+</span>
+            <span class="stat-label">Years of Excellence</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== INSTAGRAM SECTION ========== -->
+  <section class="instagram-section">
+    <div class="container">
+      <h2 class="instagram-title">
+        <i class="fab fa-instagram me-2"></i>Follow Us on Instagram
+      </h2>
+      <p class="instagram-subtitle">Tag us @SavannahBites to be featured!</p>
+      <div class="instagram-grid">
+        <div class="instagram-item">
+          <img src="image/food.png" alt="Instagram 1">
+        </div>
+        <div class="instagram-item">
+          <img src="image/interior.png" alt="Instagram 2">
+        </div>
+        <div class="instagram-item">
+          <img src="image/customers.png" alt="Instagram 3">
+        </div>
+        <div class="instagram-item">
+          <img src="image/1.png" alt="Instagram 4">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <h5><i class="fas fa-utensils me-2"></i>Savannah Bites</h5>
+          <p>Bringing authentic African and continental flavors to the heart of Kampala since 2015.</p>
+          <div class="social-links mt-3">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-tripadvisor"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Quick Links</h5>
+          <p><a href="index.html">Home</a></p>
+          <p><a href="about.html">About Us</a></p>
+          <p><a href="menu.html">Our Menu</a></p>
+          <p><a href="gallery.html">Gallery</a></p>
+          <p><a href="contact.html">Contact</a></p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Opening Hours</h5>
+          <p>Monday - Friday: 8:00 AM - 10:00 PM</p>
+          <p>Saturday: 9:00 AM - 11:00 PM</p>
+          <p>Sunday: 10:00 AM - 9:00 PM</p>
+        </div>
+      </div>
+      <hr class="footer-hr">
+      <p class="text-center mb-0">&copy; 2026 Savannah Bites Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox-close" onclick="closeLightbox()"><i class="fas fa-times"></i></span>
+    <span class="lightbox-nav lightbox-prev" onclick="changeImage(-1)"><i class="fas fa-chevron-left"></i></span>
+    <img src="" alt="Gallery Image" id="lightbox-img">
+    <span class="lightbox-nav lightbox-next" onclick="changeImage(1)"><i class="fas fa-chevron-right"></i></span>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Gallery JavaScript -->
+  <script>
+    // Gallery images array
+    const images = [
+      'image/interior.png',
+      'image/food.png',
+      'image/customers.png',
+      'image/1.png',
+      'image/interior.png'
+    ];
+    let currentIndex = 0;
+
+    // Open lightbox
+    function openLightbox(index) {
+      currentIndex = index;
+      document.getElementById('lightbox-img').src = images[index];
+      document.getElementById('lightbox').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    // Close lightbox
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+
+    // Navigate between images
+    function changeImage(direction) {
+      currentIndex += direction;
+      if (currentIndex < 0) currentIndex = images.length - 1;
+      if (currentIndex >= images.length) currentIndex = 0;
+      document.getElementById('lightbox-img').src = images[currentIndex];
+    }
+
+    // Keyboard navigation
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') changeImage(-1);
+      if (e.key === 'ArrowRight') changeImage(1);
+    });
+
+    // Close lightbox on background click
+    document.getElementById('lightbox').addEventListener('click', function(e) {
+      if (e.target === this) closeLightbox();
+    });
+  </script>
+</body>
+</html>
